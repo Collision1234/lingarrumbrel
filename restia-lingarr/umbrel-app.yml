@@ -1,0 +1,16 @@
+manifestVersion: 1
+id: restia-lingarr
+name: Lingarr
+category: media
+version: "1.0.0"
+tagline: "Traduction automatique des sous-titres (Bazarr-friendly)"
+description: >
+  Lingarr automatise la traduction de sous-titres et s'intègre facilement à Bazarr.
+  Cette app Umbrel expose l'interface web de Lingarr et ajoute une tuile (icône) sur le dashboard.
+  Configurez votre provider (ex. Mammouth OpenAI-compatible), la langue cible (ex. FR) et vos dossiers /movies et /tv.
+developer: "Lingarr (packagé pour Umbrel)"
+website: "https://github.com/lingarr/lingarr"
+repo: "https://hub.docker.com/r/lingarr/lingarr"
+support: "https://github.com/lingarr/lingarr/issues"
+port: 9876
+icon: ./assets/icon.png
